@@ -87,3 +87,75 @@
   text-align: right;
   font-size: 20px;
 }
+
+.resumen-contador {
+    display: flex;
+    gap: 15px;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.contador-estado {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.contador-estado b {
+    font-size: 32px;
+    color: #d96a50;
+}
+
+.formulario {
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 600px;
+}
+
+.fila-doble {
+    display: flex;
+    gap: 15px;
+}
+
+.fila-doble .campo {
+    flex: 1;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.campo label {
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+    padding: 8px;
+    border: 1px solid #e5ddd0;
+    border-radius: 6px;
+    background-color: #fcfaf5;
+}
+
+.boton-confirmar {
+    display: block;
+    margin: 20px auto 0;
+    width: 60%;
+    padding: 10px;
+    background-color: #d96a50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}

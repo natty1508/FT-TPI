@@ -1,5 +1,8 @@
-export default function ContadorEstados(){
+export default function ContadorEstados({cantidad, titulo}){
     return(
-xd
+        <div className="contador-estado">
+            <b>{cantidad}</b>
+            <span>{titulo}</span>
+        </div>
     )
 }

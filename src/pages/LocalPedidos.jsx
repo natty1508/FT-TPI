@@ -1,9 +1,16 @@
 import PedidoCard from "../components/PedidoCard"
+import ContadorEstados from "../components/ContadorEstados"
 
 export default function LocalPedidos() {
     return (
         <div style={{ padding: "20px" }}>
             <h1>Pedidos de hoy</h1>
+
+            <div className="resumen-contador">
+                <ContadorEstados cantidad={1} titulo="Pendiente" />
+                <ContadorEstados cantidad={1} titulo="En preparacion" />
+                <ContadorEstados cantidad={0} titulo="Entregados" />
+            </div>
 
             <PedidoCard
                 numero={2}
