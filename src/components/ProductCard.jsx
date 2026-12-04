@@ -4,7 +4,7 @@ export default function ProductCard({ imagen,nombre, detalles, precio }) {
             <img src={imagen} alt={nombre} />
             <div>
                 <h3>{nombre}</h3>
-                <p>{detalles}</p>
+                {detalles && <p>{detalles}</p>}
                 <b>${precio.toLocaleString("es-AR")}</b>
             </div>
         </div>
