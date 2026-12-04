@@ -159,3 +159,19 @@
     font-size: 16px;
     cursor: pointer;
 }
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.boton-volver {
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 20px;
+    cursor: pointer;
+}
